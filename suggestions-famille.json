@@ -1,0 +1,20 @@
+{
+  "suggestions": [
+    {
+      "id": "SUG_1796756760306_ibfh7",
+      "personId": "I500001",
+      "personName": "David RENAUD",
+      "author": "David",
+      "comment": "",
+      "field": "occu",
+      "label": "Profession",
+      "oldVal": "",
+      "newVal": "Etudiant en génie industriel",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796756760306
+    }
+  ]
+}
