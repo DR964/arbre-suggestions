@@ -1,3 +1,27 @@
 {
-  "suggestions": []
+  "suggestions": [
+    {
+      "id": "SUG_1796759863041_2bukj",
+      "personId": "I500001",
+      "personName": "David RENAUD",
+      "author": "Melissa",
+      "comment": "",
+      "field": "relative",
+      "label": "Proche (+ Enfant)",
+      "oldVal": "(Absent)",
+      "newVal": "Gabriel RENAUD",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "child",
+        "given": "Gabriel",
+        "surname": "Renaud",
+        "sex": "M",
+        "birthDate": "",
+        "birthPlace": ""
+      },
+      "createdAt": 1796759863041
+    }
+  ]
 }
