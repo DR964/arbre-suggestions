@@ -130,6 +130,22 @@
         "birthPlace": ""
       },
       "createdAt": 1796857218387
+    },
+    {
+      "id": "SUG_1796857261821_996gc",
+      "personId": "I3",
+      "personName": "Alexandre CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Correction : Houfsart et non Broussart, d'après la lecture de David de l'acte de mariage (n° 2 du 19 août 1861). La suggestion avec Broussart est à rejeter.",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "Acte de décès : Chenay, registre 2 E 163/12, acte n° 4 du 21 septembre 1900. Décédé le 21/09/1900 à 2h, 61 ans, charron, né à Chenay le 13/02/1839, fils des défunts Antoine Caillet et Clémentine Dupont, époux de Joséphine Claire Léonie Herbillon.\nActe de mariage : Chenay, registre 2 E 163/8, acte n° 2 du 19 août 1861. Marié le 19/08/1861 à 9h avec Joséphine Claire Léonie Herbillon, 18 ans, née à Chenay le 18/09/1842, fille de Jean Baptiste Herbillon et Elisabeth Joséphine Broussart. Publications 4 et 11/08/1861. Pas de contrat de mariage. L'acte nomme le père d'Alexandre 'feu Toussaint Caillet, charpentier, 50 ans' et sa mère Clémentine Dupont, 52 ans — prénom à vérifier (les autres actes disent Jean Pierre Marie Antoine / Antoine).",
+      "newVal": "Acte de décès : Chenay, registre 2 E 163/12, acte n° 4 du 21 septembre 1900. Décédé le 21/09/1900 à 2h, 61 ans, charron, né à Chenay le 13/02/1839, fils des défunts Antoine Caillet et Clémentine Dupont, époux de Joséphine Claire Léonie Herbillon.\n  Acte de mariage : Chenay, registre 2 E 163/8, acte n° 2 du 19 août 1861. Marié le 19/08/1861 à 9h avec Joséphine Claire Léonie Herbillon, 18 ans, née à Chenay le 18/09/1842, fille de Jean Baptiste Herbillon et Elisabeth Joséphine Houfsart. Publications 4 et 11/08/1861. Pas de contrat de mariage. L'acte nomme le père d'Alexandre 'feu Toussaint Caillet, charpentier, 50 ans' et sa mère Clémentine Dupont, 52 ans — prénom à vérifier (les autres actes disent Jean Pierre Marie Antoine / Antoine).",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796857261821
     }
   ]
 }
