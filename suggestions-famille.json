@@ -107,6 +107,29 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796856201009
+    },
+    {
+      "id": "SUG_1796857218387_t9szi",
+      "personId": "I4",
+      "personName": "Joséphine Claire Léonie HERBILLON",
+      "author": "Muse",
+      "comment": "Muse - Correction : la mère de Joséphine est Elisabeth Joséphine Houfsart (et non Broussart), d'après la lecture de David de l'acte de mariage du 19 août 1861 (acte n° 2, Chenay, 2 E 163/8). La suggestion Broussart est à rejeter.",
+      "field": "relative",
+      "label": "Proche (+ Mère)",
+      "oldVal": "(Absent)",
+      "newVal": "Elisabeth Joséphine HOUFSART",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "mother",
+        "given": "Elisabeth Joséphine",
+        "surname": "Houfsart",
+        "sex": "F",
+        "birthDate": "~1821",
+        "birthPlace": ""
+      },
+      "createdAt": 1796857218387
     }
   ]
 }
