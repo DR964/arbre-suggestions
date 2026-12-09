@@ -1,27 +1,3 @@
 {
-  "suggestions": [
-    {
-      "id": "SUG_1796818914792_covau",
-      "personId": "I295",
-      "personName": "Louise Emilie BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Fils de Louise Emilie Bagary, père non dénommé. Acte de naissance : Paris 14e, acte n° 4412 dressé le 21 juillet 1892, enfant né le 20 juillet 1892 à 21h, 123 boulevard de Port-Royal. Mère déclarée Louise Eugénie Bagary, 26 ans, journalière, domiciliée à Gentilly.",
-      "field": "relative",
-      "label": "Proche (+ Enfant)",
-      "oldVal": "(Absent)",
-      "newVal": "Eugène BAGARY",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": {
-        "relation": "child",
-        "given": "Eugène",
-        "surname": "Bagary",
-        "sex": "M",
-        "birthDate": "20/07/1892",
-        "birthPlace": "Paris 14e"
-      },
-      "createdAt": 1796818914792
-    }
-  ]
+  "suggestions": []
 }
