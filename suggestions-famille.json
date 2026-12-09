@@ -31,6 +31,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796819053943
+    },
+    {
+      "id": "SUG_1796819101885_hk3sr",
+      "personId": "I41",
+      "personName": "Jean Louis BAGARY",
+      "author": "Muse",
+      "comment": "Muse - Correction du prénom : Louis Jean Baptiste.",
+      "field": "given",
+      "label": "Prénom(s)",
+      "oldVal": "Jean Louis",
+      "newVal": "Louis Jean Baptiste",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796819101885
     }
   ]
 }
