@@ -125,22 +125,6 @@
         "birthPlace": ""
       },
       "createdAt": 1796782248970
-    },
-    {
-      "id": "SUG_1796782323389_1gdza",
-      "personId": "I39",
-      "personName": "Jules Germain BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Actes de naissance de Gentilly (1843, 1845, 1850), parents Jean Louis Bagary et Marie Joséphine Collet. Pour Louis Eugène: marié le 16/01/1908 à la mairie du 7e arrondissement de Paris avec Catherine Fossier (mention marginale sur son acte de naissance).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Acte de naissance n°331 dressé le 30/11/1845 à Gentilly. Parents: Jean Louis Bagary, 37 ans, et Marie Joséphine Collet, 39 ans, journaliers, hameau de la Maison Blanche n°127, Gentilly. Déclaré par la sage-femme Madeleine Augustine Brunet. Métiers: chandelier, puis plombier, puis receveur buraliste des contributions indirectes. Classe 1865, tirage au sort n°80, canton de Villejuif.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796782323389
     }
   ]
 }
