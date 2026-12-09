@@ -116,22 +116,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796819840753
-    },
-    {
-      "id": "SUG_1796819869667_0u45l",
-      "personId": "I42",
-      "personName": "Marie Joséphine COLLOT OU CULLOT",
-      "author": "Muse",
-      "comment": "Muse - Note : domiciliée Maison Blanche, Gentilly ; mère de cinq enfants Bagary ; orthographes Collet, Collot ou Callot selon les actes.",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Domiciliée Maison Blanche, Gentilly, avec son mari Louis Jean Baptiste Bagary. Mère de Edouard Alexandre (1835), Joséphine Catherine Adeline (1837), Victor Prosper (1843), Jules Germain (1845) et Louis Eugène (1850). Nom orthographié Collet, Collot ou Callot selon les actes.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796819869667
     }
   ]
 }
