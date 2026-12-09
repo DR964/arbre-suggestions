@@ -127,22 +127,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796832986775
-    },
-    {
-      "id": "SUG_1796833028648_4dgk5",
-      "personId": "I27",
-      "personName": "Lucienne Louise CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 2 du 29 juin 1901) et de la mention de mariage.",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Acte de naissance : Chenay, registre 2 E 163/12, acte n° 2 du 29 juin 1901. Née le 29/06/1901 à 10h, fille de Rose Ernest Caillet, 26 ans, charpentier, et de Zéna Victorine Guillemart, 19 ans. Mention marginale : mariage à Paris 14e le 05/03/1931 (nom lu « Delpois », incertain).",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796833028648
     }
   ]
 }
