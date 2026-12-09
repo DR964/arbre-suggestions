@@ -15,6 +15,29 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796819227384
+    },
+    {
+      "id": "SUG_1796819360294_8r6lk",
+      "personId": "I41",
+      "personName": "Louis Jean Baptiste BAGARY",
+      "author": "Muse",
+      "comment": "Muse - Mère d'après l'acte de naissance n°2 de Gentilly (1808). Orthographe Moltige retenue après comparaison paléographique ; variantes Hottige / Mottige / Mollige possibles.",
+      "field": "relative",
+      "label": "Proche (+ Mère)",
+      "oldVal": "(Absent)",
+      "newVal": "Marie MOLTIGE",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "mother",
+        "given": "Marie",
+        "surname": "Moltige",
+        "sex": "F",
+        "birthDate": "",
+        "birthPlace": ""
+      },
+      "createdAt": 1796819360294
     }
   ]
 }
