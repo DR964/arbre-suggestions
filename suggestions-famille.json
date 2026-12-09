@@ -203,22 +203,6 @@
         "birthPlace": "Gentilly"
       },
       "createdAt": 1796782323390
-    },
-    {
-      "id": "SUG_1796782367576_pmf38",
-      "personId": "I42",
-      "personName": "Marie Joséphine COLLOT OU CULLOT",
-      "author": "Muse",
-      "comment": "Muse - Âges déclarés sur les actes de naissance de ses enfants à Gentilly (35/37 ans en 1843, 37/39 ans en 1845, 41/43 ans en 1850).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Journalière, domiciliée hameau de la Maison Blanche, Gentilly. Épouse de Louis Jean Baptiste Bagary. Mère de Victor Prosper (1843), Jules Germain (1845) et Louis Eugène Bagary (1850). Orthographe du nom variable selon les actes: Collet / Collot.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796782367576
     }
   ]
 }
