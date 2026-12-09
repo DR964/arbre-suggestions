@@ -47,22 +47,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796832765716
-    },
-    {
-      "id": "SUG_1796832802170_i7g1m",
-      "personId": "I500257",
-      "personName": "Henry CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 3 du 24 juin 1881) et de la mention marginale de décès.",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Acte de naissance : Chenay, registre 2 E 163/10, acte n° 3 du 24 juin 1881. Né le 24/06/1881 à 1h, fils d'Alexandre Caillet, 42 ans, charron, et de Joséphine Claire Léonie Herbillon, 38 ans. Mention marginale : décédé à Chenay le 15/02/1952.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796832802171
     }
   ]
 }
