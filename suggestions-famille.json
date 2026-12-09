@@ -79,22 +79,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796832852407
-    },
-    {
-      "id": "SUG_1796832897026_12yrf",
-      "personId": "I3",
-      "personName": "Alexandre CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de décès (n° 4 du 21 septembre 1900).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Acte de décès : Chenay, registre 2 E 163/12, acte n° 4 du 21 septembre 1900. Décédé le 21/09/1900 à 2h, 61 ans, charron, né à Chenay le 13/02/1839, fils des défunts Antoine Caillet et Clémentine Dupont, époux de Joséphine Claire Léonie Herbillon.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796832897026
     }
   ]
 }
