@@ -1,20 +1,3 @@
 {
-  "suggestions": [
-    {
-      "id": "SUG_1796782248970_6o47p",
-      "personId": "I41",
-      "personName": "Jean Louis BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Acte de naissance n°2 du 08/01/1808, Gentilly (conversation Gemini du 09/12/2026, à vérifier sur l'acte).",
-      "field": "birt.date",
-      "label": "Date de naissance",
-      "oldVal": "",
-      "newVal": "07/01/1808",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796782248970
-    }
-  ]
+  "suggestions": []
 }
