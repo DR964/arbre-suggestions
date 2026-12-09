@@ -111,22 +111,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796834003254
-    },
-    {
-      "id": "SUG_1796839245961_61ohj",
-      "personId": "I500240",
-      "personName": "Léon Henri RENAUD",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la profession et du domicile (acte de naissance de son fils).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Profession et domicile : employé des chemins de fer, à Braine (acte de naissance de son fils Henri Georges, n° 31 du 1er mai 1920).",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796839245961
     }
   ]
 }
