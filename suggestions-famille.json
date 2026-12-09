@@ -63,22 +63,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796832802171
-    },
-    {
-      "id": "SUG_1796832852407_tjnux",
-      "personId": "I20",
-      "personName": "Ernest Théophile CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de décès (n° 1 du 19 mars 1899).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "Mariage le 3 juillet 1894 à 11H à Chenay\nActe de naissance : Chenay, registre 2 E 163/9, acte n° 1 du 27 janvier 1864, Archives départementales de la Marne.",
-      "newVal": "Mariage le 3 juillet 1894 à 11H à Chenay\nActe de naissance : Chenay, registre 2 E 163/9, acte n° 1 du 27 janvier 1864, Archives départementales de la Marne.\nActe de décès : Chenay, registre 2 E 163/12, acte n° 1 du 19 mars 1899. Décédé le 19/03/1899 à 6h, 35 ans, charpentier, né à Chenay le 21/01/1864, fils de Toussaint Antoine Caillet et Marie Cécile Honorine Grignon, époux de Julia Mathilde Disant.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796832852407
     }
   ]
 }
