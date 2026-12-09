@@ -54,22 +54,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796828951264
-    },
-    {
-      "id": "SUG_1796829064623_8e4k0",
-      "personId": "I8",
-      "personName": "Toussaint \"Jean Marie\" Antoine CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de naissance de son fils Ernest Théophile (acte n° 1 du 27 janvier 1864) dans la description.",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "Etait propriétaire\nHabitait à Chenay à sa mort.\nMort avec 2 enfants.",
-      "newVal": "Etait propriétaire\nHabitait à Chenay à sa mort.\nMort avec 2 enfants.\nPère d'Ernest Théophile Caillet : acte de naissance d'Ernest Théophile, Chenay, registre 2 E 163/9, acte n° 1 du 27 janvier 1864, Archives départementales de la Marne.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796829064623
     }
   ]
 }
