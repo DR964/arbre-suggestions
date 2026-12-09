@@ -157,29 +157,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796782323389
-    },
-    {
-      "id": "SUG_1796782323390_gren2",
-      "personId": "I39",
-      "personName": "Jules Germain BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Actes de naissance de Gentilly (1843, 1845, 1850), parents Jean Louis Bagary et Marie Joséphine Collet. Pour Louis Eugène: marié le 16/01/1908 à la mairie du 7e arrondissement de Paris avec Catherine Fossier (mention marginale sur son acte de naissance).",
-      "field": "relative",
-      "label": "Proche (+ Frère/Sœur)",
-      "oldVal": "(Absent)",
-      "newVal": "Victor Prosper BAGARY",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": {
-        "relation": "sibling",
-        "given": "Victor Prosper",
-        "surname": "Bagary",
-        "sex": "M",
-        "birthDate": "01/04/1843",
-        "birthPlace": "Gentilly"
-      },
-      "createdAt": 1796782323390
     }
   ]
 }
