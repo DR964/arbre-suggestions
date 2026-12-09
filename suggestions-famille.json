@@ -1,3 +1,20 @@
 {
-  "suggestions": []
+  "suggestions": [
+    {
+      "id": "SUG_1796855889989_cps2d",
+      "personId": "I33",
+      "personName": "Clément Toussaint CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 6 du 18 novembre 1863).",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "Publications de mariage : 29/01 et 05/02/1888, actes n° 1 et 2, registre 2 E 163/11. Époux : Clément Toussaint Caillet, 32 ans, charron à Chenay. Épouse : Amélie Victoria Quarré, 29 ans, de Chenay.",
+      "newVal": "Publications de mariage : 29/01 et 05/02/1888, actes n° 1 et 2, registre 2 E 163/11. Époux : Clément Toussaint Caillet, 32 ans, charron à Chenay. Épouse : Amélie Victoria Quarré, 29 ans, de Chenay.\nActe de naissance : Chenay, registre 2 E 163/9, acte n° 6 du 18 novembre 1863. Né le 17/11/1863 à 23h, fils d'Alexandre Caillet, 23 ans, charron, et de Joséphine Claire Léonie Herbillon, 21 ans, vigneronne. Témoins : Toussaint Antoine, 30 ans, charpentier, oncle paternel ; Louis Herbillon, 23 ans, vigneron, oncle maternel.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796855889989
+    }
+  ]
 }
