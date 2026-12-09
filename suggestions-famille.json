@@ -1,22 +1,6 @@
 {
   "suggestions": [
     {
-      "id": "SUG_1796819101885_hk3sr",
-      "personId": "I41",
-      "personName": "Jean Louis BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Correction du prénom : Louis Jean Baptiste.",
-      "field": "given",
-      "label": "Prénom(s)",
-      "oldVal": "Jean Louis",
-      "newVal": "Louis Jean Baptiste",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796819101885
-    },
-    {
       "id": "SUG_1796819188331_s3csb",
       "personId": "I41",
       "personName": "Jean Louis BAGARY",
