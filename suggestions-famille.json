@@ -47,22 +47,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796832765716
-    },
-    {
-      "id": "SUG_1796833580484_nlghg",
-      "personId": "I33",
-      "personName": "Clément Toussaint CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout des références des publications de mariage (29 janvier et 5 février 1888).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Publications de mariage : 29/01 et 05/02/1888, actes n° 1 et 2, registre 2 E 163/11. Époux : Clément Toussaint Caillet, 32 ans, charron à Chenay. Épouse : Amélie Victoria Quarré, 29 ans, de Chenay.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796833580484
     }
   ]
 }
