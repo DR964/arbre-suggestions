@@ -175,6 +175,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796835193453
+    },
+    {
+      "id": "SUG_1796839134955_mb4hh",
+      "personId": "I500259",
+      "personName": "Henri Justin Joseph BAGARY",
+      "author": "Muse",
+      "comment": "Muse - Ajout des références de la fiche matricule (matricule n° 997).",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "Matricule 997, classe 1902, 1er bureau de la Seine\n\nParcours pendant la guerre de 1914–1918:\nMobilisation et blessure (novembre 1914) : Rappelé le 11 août 1914 au Régiment d'Infanterie de Laon (affecté au 45e puis 245e Régiment d'Infanterie). Il est blessé le 18 octobre 1914 (plaie par balle à l'avant-bras droit / main) et évacué à l'hôpital de Bernay (Eure) du 20 octobre au 12 décembre 1914 — ce qui confirme pourquoi il était absent lors de la naissance de sa fille Cécile Réjane France le 15 novembre 1914 à Courcelles-Sapicourt !\n\nSuite de la guerre : Passé au 240e Régiment d'Infanterie, puis détaché aux ateliers militaires de Bourges jusqu'à sa démobilisation le 14 août 1919",
+      "newVal": "Matricule 997, classe 1902, 1er bureau de la Seine\n\nParcours pendant la guerre de 1914–1918:\nMobilisation et blessure (novembre 1914) : Rappelé le 11 août 1914 au Régiment d'Infanterie de Laon (affecté au 45e puis 245e Régiment d'Infanterie). Il est blessé le 18 octobre 1914 (plaie par balle à l'avant-bras droit / main) et évacué à l'hôpital de Bernay (Eure) du 20 octobre au 12 décembre 1914 — ce qui confirme pourquoi il était absent lors de la naissance de sa fille Cécile Réjane France le 15 novembre 1914 à Courcelles-Sapicourt !\n\nSuite de la guerre : Passé au 240e Régiment d'Infanterie, puis détaché aux ateliers militaires de Bourges jusqu'à sa démobilisation le 14 août 1919\nFiche matricule : matricule n° 997, classe 1911 (ou 1913, illisible), 18e RI, 16e RI, 19e RI, 12e RI. Blessé le 12/11/1914 au bois de la Grurie (Vauquois).",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796839134955
     }
   ]
 }
