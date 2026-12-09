@@ -86,6 +86,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796829064623
+    },
+    {
+      "id": "SUG_1796829101061_a60fv",
+      "personId": "I9",
+      "personName": "Marie Cécile Honorine GRIGNON",
+      "author": "Muse",
+      "comment": "Muse - Ajout de la référence de l'acte de naissance de son fils Ernest Théophile (acte n° 1 du 27 janvier 1864) dans la description.",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "A un frère Jean Lucie Théophile Grignon (1833/34) institueur à la retraite, habitant de Montigny sur Vesle",
+      "newVal": "A un frère Jean Lucie Théophile Grignon (1833/34) instituteur à la retraite, habitant de Montigny sur Vesle\nMère d'Ernest Théophile Caillet : acte de naissance d'Ernest Théophile, Chenay, registre 2 E 163/9, acte n° 1 du 27 janvier 1864, Archives départementales de la Marne.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796829101061
     }
   ]
 }
