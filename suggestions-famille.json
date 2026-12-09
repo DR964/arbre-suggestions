@@ -113,22 +113,6 @@
       "createdAt": 1796834003254
     },
     {
-      "id": "SUG_1796834052783_hmjqu",
-      "personId": "I1",
-      "personName": "Thérèse CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence du recensement de Tinqueux 1946.",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Recensement de Tinqueux 1946 (ménage n° 37) : Thérèse Caillet, née en 1916, épouse de Gastien Camus.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796834052783
-    },
-    {
       "id": "SUG_1796839245961_61ohj",
       "personId": "I500240",
       "personName": "Léon Henri RENAUD",
