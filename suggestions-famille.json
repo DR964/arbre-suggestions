@@ -56,22 +56,6 @@
       "createdAt": 1796828951264
     },
     {
-      "id": "SUG_1796829005610_y6sfa",
-      "personId": "I37",
-      "personName": "Anastasie Honorine CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout des références des actes de naissance (n° 2 du 14 avril 1867) et de mariage (n° 2 du 8 septembre 1887) dans la description.",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Acte de naissance : Chenay, registre 2 E 163/9, acte n° 2 du 14 avril 1867, Archives départementales de la Marne. Acte de mariage : Chenay, registre 2 E 163/11, acte n° 2 du 8 septembre 1887 (épouse Charbonneau Marius Paul Eugène).",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796829005610
-    },
-    {
       "id": "SUG_1796829064623_8e4k0",
       "personId": "I8",
       "personName": "Toussaint \"Jean Marie\" Antoine CAILLET",
