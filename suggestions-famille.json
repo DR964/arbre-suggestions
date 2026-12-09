@@ -63,22 +63,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796833850311
-    },
-    {
-      "id": "SUG_1796833900157_poycr",
-      "personId": "I5",
-      "personName": "Aimé Louis Léon CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout des références de la fiche matricule (classe 1898, matricule n° 1311).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "Matricule 1311, bureau de Reims. 161e RI (16/11/1899), puis 166e RI (03/08/1914), 366e RI (01/11/1914), 303e RI (24/04/1915), 9e Régiment du Génie (08/01/1916). Blessé le 13/04/1916. Campagne 03/08/1914-24/02/1919, démobilisé le 24/02/1919. Adresses : Paris, 98 rue d'Alleray (15e) dès le 24/02/1919, puis Chenay dès le 06/09/1921.\nActe de naissance : Chenay, registre 2 E 163/10, acte n° 3 du 29 mars 1880. Né le 29/03/1880 à 6h, fils d'Alexandre Caillet, 41 ans, charron, et de Joséphine Claire Léonie Herbillon, 37 ans.",
-      "newVal": "Matricule 1311, bureau de Reims. 161e RI (16/11/1899), puis 166e RI (03/08/1914), 366e RI (01/11/1914), 303e RI (24/04/1915), 9e Régiment du Génie (08/01/1916). Blessé le 13/04/1916. Campagne 03/08/1914-24/02/1919, démobilisé le 24/02/1919. Adresses : Paris, 98 rue d'Alleray (15e) dès le 24/02/1919, puis Chenay dès le 06/09/1921.\nActe de naissance : Chenay, registre 2 E 163/10, acte n° 3 du 29 mars 1880. Né le 29/03/1880 à 6h, fils d'Alexandre Caillet, 41 ans, charron, et de Joséphine Claire Léonie Herbillon, 37 ans.\nFiche matricule : classe 1898, matricule n° 1311, recrutement de Reims. Charron, 1,68 m. Incorporé au 161e régiment d'infanterie le 15/11/1899 ; caporal le 02/10/1900 ; envoyé en disponibilité le 19/09/1902 ; 2e RI 1905, 9e RI 1911, 161e RI 1914, 1er RI 1915. Campagne contre l'Allemagne 1914-1918. Décédé à Paris le 14/07/1927.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796833900157
     }
   ]
 }
