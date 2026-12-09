@@ -97,22 +97,6 @@
       "createdAt": 1796833957218
     },
     {
-      "id": "SUG_1796834003254_mnj0l",
-      "personId": "I2",
-      "personName": "Gastien CAMUS",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence du recensement de Tinqueux 1946.",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Recensement de Tinqueux 1946 (ménage n° 37) : Gastien Camus, né en 1907, conducteur d'automobiles, gendre de Henri Caillet.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796834003254
-    },
-    {
       "id": "SUG_1796839285618_a1m4r",
       "personId": "I500241",
       "personName": "Louise Alfredine ROUSSEL",
