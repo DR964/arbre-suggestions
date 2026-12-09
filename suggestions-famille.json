@@ -191,22 +191,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796833153922
-    },
-    {
-      "id": "SUG_1796833192840_clhau",
-      "personId": "I17",
-      "personName": "Victor Alexandre CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout des références des actes de naissance (n° 1 du 24 août 1920) et de décès (n° 2 du 26 janvier 1921).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "Mort à 6 mois",
-      "newVal": "Mort à 6 mois\nActe de naissance : Chenay, registre 2 E 163/14, acte n° 1 du 24 août 1920. Né le 23/08/1920 à 16h, fils d'Henri Caillet, 39 ans, charron, et d'Elisa Marthe Deligat, 37 ans. Acte de décès : Chenay, registre 2 E 163/14, acte n° 2 du 26 janvier 1921. Décédé le 26/01/1921 à 8h.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796833192841
     }
   ]
 }
