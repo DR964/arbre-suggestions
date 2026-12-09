@@ -100,22 +100,6 @@
         "birthPlace": "Gentilly"
       },
       "createdAt": 1796819780705
-    },
-    {
-      "id": "SUG_1796819840753_lts17",
-      "personId": "I42",
-      "personName": "Marie Joséphine COLLOT OU CULLOT",
-      "author": "Muse",
-      "comment": "Muse - Naissance vers 1806.",
-      "field": "birt.date",
-      "label": "Date de naissance",
-      "oldVal": "",
-      "newVal": "vers 1806",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796819840753
     }
   ]
 }
