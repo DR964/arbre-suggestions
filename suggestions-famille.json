@@ -1,3 +1,20 @@
 {
-  "suggestions": []
+  "suggestions": [
+    {
+      "id": "SUG_1796832663294_ve8sv",
+      "personId": "I6",
+      "personName": "Rose Ernest CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 2 du 25 avril 1875).",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "",
+      "newVal": "Acte de naissance : Chenay, registre 2 E 163/10, acte n° 2 du 25 avril 1875. Né le 25/04/1875 à 0h, fils d'Alexandre Caillet, 36 ans, charron, et de Joséphine Claire Léonie Herbillon, 32 ans, vigneronne.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796832663294
+    }
+  ]
 }
