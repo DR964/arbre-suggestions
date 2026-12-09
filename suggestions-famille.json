@@ -22,6 +22,29 @@
         "birthPlace": "Chenay"
       },
       "createdAt": 1796828423716
+    },
+    {
+      "id": "SUG_1796828571637_e51dd",
+      "personId": "I8",
+      "personName": "Toussaint \"Jean Marie\" Antoine CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Fils de Toussaint Antoine Caillet, charpentier à Chenay, et de Marie Cécile Honorine Grignon. Acte de naissance : Chenay, naissances 1863-1872, registre 2 E 163/9, acte n° 1 du 27 janvier 1864, Archives départementales de la Marne. Cousin germain d'Aimé et de Rose Ernest, à valider par David.",
+      "field": "relative",
+      "label": "Proche (+ Enfant)",
+      "oldVal": "(Absent)",
+      "newVal": "Ernest Théophile CAILLET",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "child",
+        "given": "Ernest Théophile",
+        "surname": "Caillet",
+        "sex": "M",
+        "birthDate": "27/01/1864",
+        "birthPlace": "Chenay"
+      },
+      "createdAt": 1796828571637
     }
   ]
 }
