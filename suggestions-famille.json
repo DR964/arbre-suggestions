@@ -54,6 +54,29 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796819664381
+    },
+    {
+      "id": "SUG_1796819730766_2tx44",
+      "personId": "I39",
+      "personName": "Jules Germain BAGARY",
+      "author": "Muse",
+      "comment": "Muse - Frère d'après son acte de naissance (Gentilly, acte du 3 avril 1843, Maison Blanche n°127).",
+      "field": "relative",
+      "label": "Proche (+ Frère/Sœur)",
+      "oldVal": "(Absent)",
+      "newVal": "Victor Prosper BAGARY",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "sibling",
+        "given": "Victor Prosper",
+        "surname": "Bagary",
+        "sex": "M",
+        "birthDate": "01/04/1843",
+        "birthPlace": "Gentilly"
+      },
+      "createdAt": 1796819730767
     }
   ]
 }
