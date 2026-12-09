@@ -15,6 +15,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796819101885
+    },
+    {
+      "id": "SUG_1796819188331_s3csb",
+      "personId": "I41",
+      "personName": "Jean Louis BAGARY",
+      "author": "Muse",
+      "comment": "Muse - Note d'après l'acte de naissance n°2, Gentilly, 8 janvier 1808.",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "Descendance prouvée par actes : Edouard Alexandre Bagary (né 26 mars 1835 Gentilly) ; sa fille Louise Emilie Bagary (née 28 juillet 1866 Gentilly, acte n° 114, mère Marie Louise Boullenat) ; ses enfants Alice (née 20 mai 1888 Paris 14e, acte n° 2481), Eugénie (née 14 octobre 1890 Paris 14e, acte n° 5411) et Eugène (né 20 juillet 1892 Paris 14e, acte n° 4412), père non dénommé. Vigilance : Louise est dite Emilie sur son acte de naissance mais Eugénie sur les actes de ses enfants — identification très probable (âges concordants) mais à confirmer avant fusion. Pistes non vérifiées par acte : Hyppolite Auguste Bagary (11 juin 1839) et Henry Constant Bagary (20 février 1841), vus seulement dans la table décennale de Gentilly 1833-1842. Variante d'orthographe : la mère est écrite Callot sur l'acte de 1835.",
+      "newVal": "Descendance prouvée par actes : Edouard Alexandre Bagary (né 26 mars 1835 Gentilly) ; sa fille Louise Emilie Bagary (née 28 juillet 1866 Gentilly, acte n° 114, mère Marie Louise Boullenat) ; ses enfants Alice (née 20 mai 1888 Paris 14e, acte n° 2481), Eugénie (née 14 octobre 1890 Paris 14e, acte n° 5411) et Eugène (né 20 juillet 1892 Paris 14e, acte n° 4412), père non dénommé. Vigilance : Louise est dite Emilie sur son acte de naissance mais Eugénie sur les actes de ses enfants — identification très probable (âges concordants) mais à confirmer avant fusion. Pistes non vérifiées par acte : Hyppolite Auguste Bagary (11 juin 1839) et Henry Constant Bagary (20 février 1841), vus seulement dans la table décennale de Gentilly 1833-1842. Variante d'orthographe : la mère est écrite Callot sur l'acte de 1835.\nActe de naissance n°2, Gentilly, 8 janvier 1808 : né le 7 janvier 1808 à 22h, fils de François Honoré Bagary, déchargeur à Gentilly, et de Marie Moltige (mariés à Paris vers 1800).",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796819188331
     }
   ]
 }
