@@ -1,3 +1,27 @@
 {
-  "suggestions": []
+  "suggestions": [
+    {
+      "id": "SUG_1796827860986_1bml6",
+      "personId": "I3",
+      "personName": "Alexandre CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Fille d'Alexandre Caillet, charron à Chenay, et de Joséphine Claire Léonie Herbillon. Acte de naissance : Chenay, naissances 1863-1872, registre 2 E 163/9, acte n° 5 du 18 juin 1869, Archives départementales de la Marne. Sœur aînée probable d'Aimé (1880) et de Rose Ernest (1875), à valider par David.",
+      "field": "relative",
+      "label": "Proche (+ Enfant)",
+      "oldVal": "(Absent)",
+      "newVal": "Marie Alphonsine CAILLET",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "child",
+        "given": "Marie Alphonsine",
+        "surname": "Caillet",
+        "sex": "F",
+        "birthDate": "18/06/1869",
+        "birthPlace": "Chenay"
+      },
+      "createdAt": 1796827860986
+    }
+  ]
 }
