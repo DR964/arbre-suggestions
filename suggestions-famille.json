@@ -49,29 +49,6 @@
       "createdAt": 1796782248970
     },
     {
-      "id": "SUG_1796782248970_sud8x",
-      "personId": "I41",
-      "personName": "Jean Louis BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Acte de naissance n°2 du 08/01/1808, Gentilly (conversation Gemini du 09/12/2026, à vérifier sur l'acte).",
-      "field": "relative",
-      "label": "Proche (+ Père)",
-      "oldVal": "(Absent)",
-      "newVal": "François Honoré BAGARY",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": {
-        "relation": "father",
-        "given": "François Honoré",
-        "surname": "Bagary",
-        "sex": "M",
-        "birthDate": "",
-        "birthPlace": ""
-      },
-      "createdAt": 1796782248970
-    },
-    {
       "id": "SUG_1796782248970_iccmv",
       "personId": "I41",
       "personName": "Jean Louis BAGARY",
