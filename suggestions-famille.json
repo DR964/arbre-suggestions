@@ -1,29 +1,6 @@
 {
   "suggestions": [
     {
-      "id": "SUG_1796828666353_mk0l9",
-      "personId": "I3",
-      "personName": "Alexandre CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Frère d'Alexandre Caillet. Preuve : acte de naissance de son fils Ernest Théophile (Chenay, registre 2 E 163/9, acte n° 1 du 27 janvier 1864), où Alexandre Caillet est témoin comme oncle paternel de l'enfant. À valider par David ; rejeter si le lien de fratrie est déjà dans l'arbre.",
-      "field": "relative",
-      "label": "Proche (+ Frère/Sœur)",
-      "oldVal": "(Absent)",
-      "newVal": "Toussaint Antoine CAILLET",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": {
-        "relation": "sibling",
-        "given": "Toussaint Antoine",
-        "surname": "Caillet",
-        "sex": "M",
-        "birthDate": "22/08/1832",
-        "birthPlace": "Bouleuse"
-      },
-      "createdAt": 1796828666353
-    },
-    {
       "id": "SUG_1796828732094_r202p",
       "personId": "I8",
       "personName": "Toussaint \"Jean Marie\" Antoine CAILLET",
