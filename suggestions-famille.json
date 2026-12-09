@@ -84,6 +84,29 @@
         "birthPlace": ""
       },
       "createdAt": 1796856114042
+    },
+    {
+      "id": "SUG_1796856174506_t5plv",
+      "personId": "I303",
+      "personName": "Marie Alphonsine CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Ajout de l'époux de Marie Alphonsine, Albert Jean Baptiste Jonot, d'après l'acte de mariage du 12 octobre 1889 (acte n° 3, Chenay, 2 E 163/11).",
+      "field": "relative",
+      "label": "Proche (+ Conjoint(e))",
+      "oldVal": "(Absent)",
+      "newVal": "Albert Jean Baptiste JONOT",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "spouse",
+        "given": "Albert Jean Baptiste",
+        "surname": "Jonot",
+        "sex": "M",
+        "birthDate": "04/02/1861",
+        "birthPlace": ""
+      },
+      "createdAt": 1796856174506
     }
   ]
 }
