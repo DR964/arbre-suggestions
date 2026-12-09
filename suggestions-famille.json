@@ -143,6 +143,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796834159634
+    },
+    {
+      "id": "SUG_1796839208941_jr1gn",
+      "personId": "I500239",
+      "personName": "Henri Georges RENAUD",
+      "author": "Muse",
+      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 31 du 1er mai 1920).",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "",
+      "newVal": "Acte de naissance : Braine, acte n° 31 du 1er mai 1920. Né le 01/05/1920, fils de Léon Henri Renaud, 27 ans, employé des chemins de fer, et de Louise Alphonsine Roussel, 25 ans, sans profession.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796839208941
     }
   ]
 }
