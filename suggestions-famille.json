@@ -22,22 +22,6 @@
         "birthPlace": ""
       },
       "createdAt": 1796828732094
-    },
-    {
-      "id": "SUG_1796828886704_v1gpb",
-      "personId": "I29",
-      "personName": "Marie Félicie Joséphine CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de naissance dans la description (acte n° 4 du 7 juin 1862).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Acte de naissance : Chenay, registre 2 E 163/8, acte n° 4 du 7 juin 1862, Archives départementales de la Marne.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796828886705
     }
   ]
 }
