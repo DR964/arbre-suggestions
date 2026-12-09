@@ -63,22 +63,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796833850311
-    },
-    {
-      "id": "SUG_1796839545407_j92k4",
-      "personId": "I7",
-      "personName": "Jean Pierre Marie Antoine CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout des références prouvant l'existence de Jean Pierre Marie Antoine Caillet par les actes de ses fils Toussaint et Alexandre.",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Fils : Toussaint Antoine Caillet, né le 22/08/1832 à Bouleuse, acte de naissance n° 2 dressé le 23/08/1832, registre 2 E 82/3. Déclarant : Jean Pierre Marie Antoine Caillet, 25 ans, charpentier à Bouleuse ; mère : Marie Clémentine Dupont, 22 ans. Décès de Toussaint : Chenay, acte n° 3 dressé le 31/05/1902, décédé le 30/05/1902, fils des défunts Jean Pierre Marie Antoine Caillet et Marie Clémentine Dupont. Décès d'Alexandre : Chenay, acte n° 4 du 21/09/1900, fils des défunts Antoine Caillet et Clémentine Dupont.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796839545408
     }
   ]
 }
