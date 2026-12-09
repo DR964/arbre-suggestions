@@ -1,3 +1,27 @@
 {
-  "suggestions": []
+  "suggestions": [
+    {
+      "id": "SUG_1796816320887_487wo",
+      "personId": "I41",
+      "personName": "Jean Louis BAGARY",
+      "author": "Muse",
+      "comment": "Muse - Fille de Louis Jean Baptiste Bagary et Marie Joséphine Collot. Acte de naissance : Gentilly, naissances 1833-1837, acte n° 64 dressé le 21 mars 1837, enfant née le 19 mars 1837 à 17h.",
+      "field": "relative",
+      "label": "Proche (+ Enfant)",
+      "oldVal": "(Absent)",
+      "newVal": "Joséphine Catherine Adeline BAGARY",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "child",
+        "given": "Joséphine Catherine Adeline",
+        "surname": "Bagary",
+        "sex": "F",
+        "birthDate": "1837-03-19",
+        "birthPlace": "Gentilly"
+      },
+      "createdAt": 1796816320887
+    }
+  ]
 }
