@@ -111,6 +111,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796832946560
+    },
+    {
+      "id": "SUG_1796832986775_4nvcc",
+      "personId": "I28",
+      "personName": "Robert Emile CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 6 du 19 décembre 1896) et de la mention de mariage.",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "",
+      "newVal": "Acte de naissance : Chenay, registre 2 E 163/12, acte n° 6 du 19 décembre 1896. Né le 19/12/1896 à 9h, fils d'Ernest Théophile Caillet, 32 ans, charpentier, et de Julia Mathilde Disant, 22 ans, épicière. Mention marginale : marié à Reims le 29/04/1926 (nom du conjoint illisible).",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796832986775
     }
   ]
 }
