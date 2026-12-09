@@ -1,3 +1,36 @@
 {
-  "suggestions": []
+  "suggestions": [
+    {
+      "id": "SUG_1796781981617_uuvj2",
+      "personId": "I5",
+      "personName": "Aimé Louis Léon CAILLET",
+      "author": "David",
+      "comment": "Test suggestion - fiche matricule 1311, bureau de Reims, Archives départementales de la Marne 1 R 1264 ; décès transcrit à la mairie de Paris 15e.",
+      "field": "deat.date",
+      "label": "Date de décès",
+      "oldVal": "",
+      "newVal": "14 JUL 1927",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796781981617
+    },
+    {
+      "id": "SUG_1796781981617_qovce",
+      "personId": "I5",
+      "personName": "Aimé Louis Léon CAILLET",
+      "author": "David",
+      "comment": "Test suggestion - fiche matricule 1311, bureau de Reims, Archives départementales de la Marne 1 R 1264 ; décès transcrit à la mairie de Paris 15e.",
+      "field": "deat.place",
+      "label": "Lieu de décès",
+      "oldVal": "",
+      "newVal": "Paris (15e)",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796781981617
+    }
+  ]
 }
