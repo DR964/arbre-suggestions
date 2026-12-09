@@ -1,27 +1,3 @@
 {
-  "suggestions": [
-    {
-      "id": "SUG_1796818759764_8p4ri",
-      "personId": "I295",
-      "personName": "Louise Emilie BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Fille de Louise Emilie Bagary, père non dénommé. Acte de naissance : Paris 14e, acte n° 2481 dressé le 22 mai 1888, enfant née le 20 mai 1888 à 21h, 47 rue du faubourg Saint-Jacques. Mère déclarée Louisa Bagary, 21 ans, blanchisseuse, domiciliée à Gentilly.",
-      "field": "relative",
-      "label": "Proche (+ Enfant)",
-      "oldVal": "(Absent)",
-      "newVal": "Alice BAGARY",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": {
-        "relation": "child",
-        "given": "Alice",
-        "surname": "Bagary",
-        "sex": "F",
-        "birthDate": "20/05/1888",
-        "birthPlace": "Paris 14e"
-      },
-      "createdAt": 1796818759764
-    }
-  ]
+  "suggestions": []
 }
