@@ -148,22 +148,6 @@
       "createdAt": 1796857261821
     },
     {
-      "id": "SUG_1796857299413_b2eip",
-      "personId": "I4",
-      "personName": "Joséphine Claire Léonie HERBILLON",
-      "author": "Muse",
-      "comment": "Muse - Correction : Houfsart et non Broussart, d'après la lecture de David de l'acte de mariage (n° 2 du 19 août 1861). La suggestion avec Broussart est à rejeter.",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "Acte de mariage : Chenay, registre 2 E 163/8, acte n° 2 du 19 août 1861. Mariée le 19/08/1861 à 9h avec Alexandre Caillet, 22 ans, charron, né à Chenay le 13/02/1839. Née à Chenay le 18/09/1842, fille de Jean Baptiste Herbillon, 48 ans, cultivateur, et d'Elisabeth Joséphine Broussart, 40 ans, cultivateurs à Chenay. Publications 4 et 11/08/1861. Pas de contrat de mariage.",
-      "newVal": "Acte de mariage : Chenay, registre 2 E 163/8, acte n° 2 du 19 août 1861. Mariée le 19/08/1861 à 9h avec Alexandre Caillet, 22 ans, charron, né à Chenay le 13/02/1839. Née à Chenay le 18/09/1842, fille de Jean Baptiste Herbillon, 48 ans, cultivateur, et d'Elisabeth Joséphine Houfsart, 40 ans, cultivateurs à Chenay. Publications 4 et 11/08/1861. Pas de contrat de mariage.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796857299413
-    },
-    {
       "id": "SUG_1796857359082_rcjid",
       "personId": "I303",
       "personName": "Marie Alphonsine CAILLET",
