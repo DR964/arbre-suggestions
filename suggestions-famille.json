@@ -143,22 +143,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796833028648
-    },
-    {
-      "id": "SUG_1796833076473_voje5",
-      "personId": "I14",
-      "personName": "Simone Marie Ernestine CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 2 du 18 août 1914).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Acte de naissance : Chenay, registre 2 E 163/14, acte n° 2 du 18 août 1914. Née le 16/08/1914 à 6h, fille de Rose Ernest Caillet, 39 ans, charpentier, et de Zéna Victorine Guillemart, 32 ans.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796833076473
     }
   ]
 }
