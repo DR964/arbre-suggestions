@@ -1,22 +1,6 @@
 {
   "suggestions": [
     {
-      "id": "SUG_1796819227384_n4v5i",
-      "personId": "I41",
-      "personName": "Louis Jean Baptiste BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Père d'après l'acte de naissance n°2 de Gentilly (1808). Profession déchargeur à Gentilly, dans la note de la fiche.",
-      "field": "given",
-      "label": "Prénom(s)",
-      "oldVal": "Louis Jean Baptiste",
-      "newVal": "Jean Louis",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796819227384
-    },
-    {
       "id": "SUG_1796819227384_qx2ji",
       "personId": "I41",
       "personName": "Louis Jean Baptiste BAGARY",
