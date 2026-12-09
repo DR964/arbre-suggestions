@@ -239,22 +239,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796835434108
-    },
-    {
-      "id": "SUG_1796835496952_q6d8b",
-      "personId": "I39",
-      "personName": "Jules Germain BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Ajout des références de la fiche matricule (classe 1865, matricule n° 1613).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "Acte de naissance n°331, Gentilly : né le 29 novembre 1845 à 08h, fils de Jean Louis Bagary et Marie Joséphine Collet, rue de Bicêtre, Gentilly. Chandelier, puis plombier, puis receveur buraliste des contributions indirectes (1882, Montrouge). Classe 1865. Décédé avant 1902.",
-      "newVal": "Acte de naissance n°331, Gentilly : né le 29 novembre 1845 à 08h, fils de Jean Louis Bagary et Marie Joséphine Collet, rue de Bicêtre, Gentilly. Chandelier, puis plombier, puis receveur buraliste des contributions indirectes (1882, Montrouge). Classe 1865. Décédé avant 1902.\nFiche matricule : classe 1865, matricule n° 1613, tirage n° 80. 99e régiment de ligne, volontaire de 1re classe.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796835496952
     }
   ]
 }
