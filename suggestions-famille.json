@@ -54,6 +54,29 @@
         "birthPlace": ""
       },
       "createdAt": 1796856027429
+    },
+    {
+      "id": "SUG_1796856077101_h10ek",
+      "personId": "I4",
+      "personName": "Joséphine Claire Léonie HERBILLON",
+      "author": "Muse",
+      "comment": "Muse - Ajout de la mère de Joséphine, Elisabeth Joséphine Broussart, d'après son acte de mariage du 19 août 1861 (acte n° 2, Chenay, 2 E 163/8).",
+      "field": "relative",
+      "label": "Proche (+ Mère)",
+      "oldVal": "(Absent)",
+      "newVal": "Elisabeth Joséphine BROUSSART",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "mother",
+        "given": "Elisabeth Joséphine",
+        "surname": "Broussart",
+        "sex": "F",
+        "birthDate": "~1821",
+        "birthPlace": ""
+      },
+      "createdAt": 1796856077102
     }
   ]
 }
