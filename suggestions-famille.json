@@ -31,22 +31,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796833758804
-    },
-    {
-      "id": "SUG_1796833800550_8ussa",
-      "personId": "I20",
-      "personName": "Ernest Théophile CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout des références des publications de mariage et de l'acte de mariage (3 juillet 1894, acte n° 3).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "Mariage le 3 juillet 1894 à 11H à Chenay\nActe de naissance : Chenay, registre 2 E 163/9, acte n° 1 du 27 janvier 1864, Archives départementales de la Marne.\nActe de décès : Chenay, registre 2 E 163/12, acte n° 1 du 19 mars 1899. Décédé le 19/03/1899 à 6h, 35 ans, charpentier, né à Chenay le 21/01/1864, fils de Toussaint Antoine Caillet et Marie Cécile Honorine Grignon, époux de Julia Mathilde Disant.",
-      "newVal": "Mariage le 3 juillet 1894 à 11H à Chenay\nActe de naissance : Chenay, registre 2 E 163/9, acte n° 1 du 27 janvier 1864, Archives départementales de la Marne.\nActe de décès : Chenay, registre 2 E 163/12, acte n° 1 du 19 mars 1899. Décédé le 19/03/1899 à 6h, 35 ans, charpentier, né à Chenay le 21/01/1864, fils de Toussaint Antoine Caillet et Marie Cécile Honorine Grignon, époux de Julia Mathilde Disant.\nPublications de mariage : 17 et 24/06/1894, actes n° 7 et 8, registre 2 E 163/12. Mariage : 03/07/1894 à 11h, acte n° 3. Épouse : Julia Mathilde Disant, 20 ans, épicière. Témoins : Jean Lucie Théophile Grignon, 60 ans, oncle ; Alexandre Caillet, 55 ans, oncle ; Camille Choisel, 26 ans, beau-frère ; Pierre Gustave Henri Caillet, 26 ans, frère.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796833800551
     }
   ]
 }
