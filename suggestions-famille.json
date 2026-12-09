@@ -79,6 +79,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796833900157
+    },
+    {
+      "id": "SUG_1796833957218_ncu2d",
+      "personId": "I500257",
+      "personName": "Henry CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Ajout de la référence du recensement de Tinqueux 1946.",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "Acte de naissance : Chenay, registre 2 E 163/10, acte n° 3 du 24 juin 1881. Né le 24/06/1881 à 1h, fils d'Alexandre Caillet, 42 ans, charron, et de Joséphine Claire Léonie Herbillon, 38 ans. Mention marginale : décédé à Chenay le 15/02/1952.",
+      "newVal": "Acte de naissance : Chenay, registre 2 E 163/10, acte n° 3 du 24 juin 1881. Né le 24/06/1881 à 1h, fils d'Alexandre Caillet, 42 ans, charron, et de Joséphine Claire Léonie Herbillon, 38 ans. Mention marginale : décédé à Chenay le 15/02/1952.Recensement de Tinqueux 1946 (ménage n° 37) : Henri Caillet, né en 1881 à Chenay, bûcheron.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796833957218
     }
   ]
 }
