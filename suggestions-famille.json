@@ -91,6 +91,22 @@
         "birthPlace": ""
       },
       "createdAt": 1796856174506
+    },
+    {
+      "id": "SUG_1796856201009_n3nzo",
+      "personId": "I303",
+      "personName": "Marie Alphonsine CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Date du mariage de Marie Alphonsine Caillet et Albert Jean Baptiste Jonot : 12 octobre 1889, acte n° 3, Chenay, 2 E 163/11.",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "Publications de mariage : 29/09 et 06/10/1889, actes n° 9 et 10, registre 2 E 163/11. Époux : Albert Jean Baptiste Jonot, 28 ans, vigneron. Épouse : Marie Alphonsine Caillet, 20 ans.",
+      "newVal": "Publications de mariage : 29/09 et 06/10/1889, actes n° 9 et 10, registre 2 E 163/11. Époux : Albert Jean Baptiste Jonot, 28 ans, vigneron. Épouse : Marie Alphonsine Caillet, 20 ans.\nActe de mariage : Chenay, registre 2 E 163/11, acte n° 3 du 12 octobre 1889. Mariée le 12/10/1889 avec Albert Jean Baptiste Jonot, 28 ans, vigneron, né le 04/02/1861, fils de Joseph Henri Jonot et Marguerite Mélanie Juiart.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796856201009
     }
   ]
 }
