@@ -1,29 +1,6 @@
 {
   "suggestions": [
     {
-      "id": "SUG_1796818873751_mzri0",
-      "personId": "I295",
-      "personName": "Louise Emilie BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Fille de Louise Emilie Bagary, père non dénommé. Acte de naissance : Paris 14e, acte n° 5411 dressé le 17 octobre 1890, enfant née le 14 octobre 1890, 47 rue du faubourg Saint-Jacques. Mère déclarée Louise Bagary, 24 ans, journalière.",
-      "field": "relative",
-      "label": "Proche (+ Enfant)",
-      "oldVal": "(Absent)",
-      "newVal": "Eugénie BAGARY",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": {
-        "relation": "child",
-        "given": "Eugénie",
-        "surname": "Bagary",
-        "sex": "F",
-        "birthDate": "14/10/1890",
-        "birthPlace": "Paris 14e"
-      },
-      "createdAt": 1796818873751
-    },
-    {
       "id": "SUG_1796818914792_covau",
       "personId": "I295",
       "personName": "Louise Emilie BAGARY",
