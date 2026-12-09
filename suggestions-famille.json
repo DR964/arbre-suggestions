@@ -22,6 +22,29 @@
         "birthPlace": "Bouleuse"
       },
       "createdAt": 1796828666353
+    },
+    {
+      "id": "SUG_1796828732094_r202p",
+      "personId": "I8",
+      "personName": "Toussaint \"Jean Marie\" Antoine CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Épouse de Toussaint Antoine Caillet, mère d'Ernest Théophile. Acte de naissance d'Ernest Théophile : Chenay, registre 2 E 163/9, acte n° 1 du 27 janvier 1864, Archives départementales de la Marne (mère âgée de 26 ans, vigneronne). À valider par David ; rejeter si elle est déjà dans l'arbre.",
+      "field": "relative",
+      "label": "Proche (+ Conjoint(e))",
+      "oldVal": "(Absent)",
+      "newVal": "Marie Cécile Honorine GRIGNON",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "spouse",
+        "given": "Marie Cécile Honorine",
+        "surname": "Grignon",
+        "sex": "F",
+        "birthDate": "",
+        "birthPlace": ""
+      },
+      "createdAt": 1796828732094
     }
   ]
 }
