@@ -47,29 +47,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796782248970
-    },
-    {
-      "id": "SUG_1796782248970_iccmv",
-      "personId": "I41",
-      "personName": "Jean Louis BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Acte de naissance n°2 du 08/01/1808, Gentilly (conversation Gemini du 09/12/2026, à vérifier sur l'acte).",
-      "field": "relative",
-      "label": "Proche (+ Mère)",
-      "oldVal": "(Absent)",
-      "newVal": "Marie MOLTIGE",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": {
-        "relation": "mother",
-        "given": "Marie",
-        "surname": "Moltige",
-        "sex": "F",
-        "birthDate": "",
-        "birthPlace": ""
-      },
-      "createdAt": 1796782248970
     }
   ]
 }
