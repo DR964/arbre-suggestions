@@ -47,6 +47,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796819101885
+    },
+    {
+      "id": "SUG_1796819123247_xtacw",
+      "personId": "I41",
+      "personName": "Jean Louis BAGARY",
+      "author": "Muse",
+      "comment": "Muse - Date de naissance : 07/01/1808.",
+      "field": "birt.date",
+      "label": "Date de naissance",
+      "oldVal": "",
+      "newVal": "07/01/1808",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796819123247
     }
   ]
 }
