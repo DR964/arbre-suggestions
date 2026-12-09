@@ -207,22 +207,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796835312857
-    },
-    {
-      "id": "SUG_1796835376606_7r6ox",
-      "personId": "I293",
-      "personName": "Edouard Alexandre BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 66 du 27 mars 1835, pas 101).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Acte de naissance : Gentilly, acte n° 66 du 27 mars 1835. Né le 26/03/1835, fils de Louis Jean Baptiste Bagary et de Marie Joséphine Callot. Attention : le n° 101 donné par la table alphabétique est faux, l'acte n° 101 de 1835 est celui de Joseph Benoît Brayez.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796835376606
     }
   ]
 }
