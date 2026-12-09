@@ -15,6 +15,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796833696189
+    },
+    {
+      "id": "SUG_1796833758803_moc4j",
+      "personId": "I29",
+      "personName": "Marie Félicie Joséphine CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Ajout des références des publications de mariage (10 et 17 novembre 1889).",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "Acte de naissance : Chenay, registre 2 E 163/8, acte n° 4 du 7 juin 1862, Archives départementales de la Marne.",
+      "newVal": "Acte de naissance : Chenay, registre 2 E 163/8, acte n° 4 du 7 juin 1862, Archives départementales de la Marne.\nPublications de mariage : 10 et 17/11/1889, actes n° 11 et 13, registre 2 E 163/11. Époux : Séverin Louis Émile Marache, 24 ans, charpentier à Chenay. Épouse : Marie Félicie Joséphine Caillet, 27 ans, vigneronne.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796833758804
     }
   ]
 }
