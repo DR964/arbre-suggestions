@@ -31,22 +31,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796819123247
-    },
-    {
-      "id": "SUG_1796819142283_dxl9n",
-      "personId": "I41",
-      "personName": "Jean Louis BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Lieu de naissance : Gentilly.",
-      "field": "birt.place",
-      "label": "Lieu de naissance",
-      "oldVal": "",
-      "newVal": "Gentilly",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796819142283
     }
   ]
 }
