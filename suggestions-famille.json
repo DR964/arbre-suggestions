@@ -175,22 +175,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796835193453
-    },
-    {
-      "id": "SUG_1796835249650_a3rqp",
-      "personId": "I298",
-      "personName": "Eugène BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 4412 du 20 juillet 1892).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Acte de naissance : Paris 14e, acte n° 4412 du 20 juillet 1892. Né le 20/07/1892 à 123 boulevard de Port-Royal, fils de Louise Eugénie Bagary, sans père déclaré.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796835249650
     }
   ]
 }
