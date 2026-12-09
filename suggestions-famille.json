@@ -1,22 +1,6 @@
 {
   "suggestions": [
     {
-      "id": "SUG_1796782180447_5982z",
-      "personId": "I5",
-      "personName": "Aimé Louis Léon CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Fiche matricule 1311, bureau de Reims, Archives départementales de la Marne 1 R 1264.",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Matricule 1311, bureau de Reims. Incorporé le 16/11/1899 au 161e RI, puis 166e RI (03/08/1914), 366e RI (01/11/1914), 303e RI (24/04/1915), 9e Régiment du Génie (08/01/1916, transmissions). Blessé, entré le 13/04/1916 à l'ambulance 2/2. Démobilisé le 24/02/1919. Adresses: Paris, 98 rue d'Alleray (15e) à partir du 24/02/1919, puis Chenay à partir du 06/09/1921.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796782180447
-    },
-    {
       "id": "SUG_1796782248970_6o47p",
       "personId": "I41",
       "personName": "Jean Louis BAGARY",
