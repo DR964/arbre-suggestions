@@ -159,6 +159,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796833076473
+    },
+    {
+      "id": "SUG_1796833114857_sny62",
+      "personId": "I500115",
+      "personName": "Robert Clément CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 1 du 19 septembre 1908) et de la mention de mariage.",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "",
+      "newVal": "Acte de naissance : Chenay, registre 2 E 163/13, acte n° 1 du 19 septembre 1908. Né le 19/09/1908 à 1h, fils d'Henri Caillet, 27 ans, charron, et de Marthe Elisa Deligot, 25 ans. Mention marginale : marié le 16/04/1938 avec Cécile Hélène France Bagary.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796833114857
     }
   ]
 }
