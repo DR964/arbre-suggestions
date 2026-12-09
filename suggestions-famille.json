@@ -1,22 +1,6 @@
 {
   "suggestions": [
     {
-      "id": "SUG_1796819053943_dijkz",
-      "personId": "I5",
-      "personName": "Aimé Louis Léon CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Note d'après la fiche matricule 1311, bureau de Reims.",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Matricule 1311, bureau de Reims. 161e RI (16/11/1899), puis 166e RI (03/08/1914), 366e RI (01/11/1914), 303e RI (24/04/1915), 9e Régiment du Génie (08/01/1916). Blessé le 13/04/1916. Campagne 03/08/1914-24/02/1919, démobilisé le 24/02/1919. Adresses : Paris, 98 rue d'Alleray (15e) dès le 24/02/1919, puis Chenay dès le 06/09/1921.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796819053943
-    },
-    {
       "id": "SUG_1796819101885_hk3sr",
       "personId": "I41",
       "personName": "Jean Louis BAGARY",
