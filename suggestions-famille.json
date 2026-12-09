@@ -223,22 +223,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796835376606
-    },
-    {
-      "id": "SUG_1796835434108_dh57i",
-      "personId": "I294",
-      "personName": "Joséphine Catherine Adeline BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 64 du 19 mars 1837).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Acte de naissance : Gentilly, acte n° 64 du 19 mars 1837. Née le 19/03/1837, fille de Louis Jean Baptiste Bagary, 29 ans, et de Marie Joséphine Collot, 31 ans.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796835434108
     }
   ]
 }
