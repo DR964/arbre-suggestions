@@ -38,22 +38,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796828886705
-    },
-    {
-      "id": "SUG_1796828951264_v65ch",
-      "personId": "I20",
-      "personName": "Ernest Théophile CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de naissance dans la description (acte n° 1 du 27 janvier 1864).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "Mariage le 3 juillet 1894 à 11H à Chenay",
-      "newVal": "Mariage le 3 juillet 1894 à 11H à Chenay\nActe de naissance : Chenay, registre 2 E 163/9, acte n° 1 du 27 janvier 1864, Archives départementales de la Marne.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796828951264
     }
   ]
 }
