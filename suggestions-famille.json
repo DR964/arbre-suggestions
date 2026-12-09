@@ -1,22 +1,6 @@
 {
   "suggestions": [
     {
-      "id": "SUG_1796819053943_1dxlo",
-      "personId": "I5",
-      "personName": "Aimé Louis Léon CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Note d'après la fiche matricule 1311, bureau de Reims.",
-      "field": "deat.place",
-      "label": "Lieu de décès",
-      "oldVal": "Paris (15e)",
-      "newVal": "",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796819053943
-    },
-    {
       "id": "SUG_1796819053943_dijkz",
       "personId": "I5",
       "personName": "Aimé Louis Léon CAILLET",
