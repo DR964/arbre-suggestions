@@ -191,22 +191,6 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796835249650
-    },
-    {
-      "id": "SUG_1796835312857_b8v8i",
-      "personId": "I295",
-      "personName": "Louise Emilie BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 114 du 28 juillet 1866).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "",
-      "newVal": "Acte de naissance : Gentilly, acte n° 114 du 28 juillet 1866. Née le 28/07/1866, fille d'Edouard Alexandre Bagary, 31 ans, chandelier, et de Marie Louise Boullenat, 22 ans, journalière.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796835312857
     }
   ]
 }
