@@ -129,22 +129,6 @@
       "createdAt": 1796834052783
     },
     {
-      "id": "SUG_1796834159634_b3zla",
-      "personId": "I500115",
-      "personName": "Robert Clément CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Ajout de la référence de l'acte de décès (INSEE n° 36 du 3 novembre 1995).",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "Acte de naissance : Chenay, registre 2 E 163/13, acte n° 1 du 19 septembre 1908. Né le 19/09/1908 à 1h, fils d'Henri Caillet, 27 ans, charron, et de Marthe Elisa Deligot, 25 ans. Mention marginale : marié le 16/04/1938 avec Cécile Hélène France Bagary.",
-      "newVal": "Acte de naissance : Chenay, registre 2 E 163/13, acte n° 1 du 19 septembre 1908. Né le 19/09/1908 à 1h, fils d'Henri Caillet, 27 ans, charron, et de Marthe Elisa Deligot, 25 ans. Mention marginale : marié le 16/04/1938 avec Cécile Hélène France Bagary.\nActe de décès : acte INSEE n° 36 du 03/11/1995 à Tinqueux.",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796834159634
-    },
-    {
       "id": "SUG_1796839208941_jr1gn",
       "personId": "I500239",
       "personName": "Henri Georges RENAUD",
