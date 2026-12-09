@@ -77,6 +77,29 @@
         "birthPlace": "Gentilly"
       },
       "createdAt": 1796819730767
+    },
+    {
+      "id": "SUG_1796819780705_wbzqs",
+      "personId": "I39",
+      "personName": "Jules Germain BAGARY",
+      "author": "Muse",
+      "comment": "Muse - Frère d'après son acte de naissance (Gentilly, acte du 14 juin 1850, Maison Blanche n°111). Marié le 16/01/1908 à la mairie de Paris 7e avec Catherine Fossier.",
+      "field": "relative",
+      "label": "Proche (+ Frère/Sœur)",
+      "oldVal": "(Absent)",
+      "newVal": "Louis Eugène BAGARY",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "sibling",
+        "given": "Louis Eugène",
+        "surname": "Bagary",
+        "sex": "M",
+        "birthDate": "12/06/1850",
+        "birthPlace": "Gentilly"
+      },
+      "createdAt": 1796819780705
     }
   ]
 }
