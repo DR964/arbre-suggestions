@@ -1,27 +1,3 @@
 {
-  "suggestions": [
-    {
-      "id": "SUG_1796817525119_v76gy",
-      "personId": "I41",
-      "personName": "Jean Louis BAGARY",
-      "author": "Muse",
-      "comment": "Muse - TEST : fils de Louis Jean Baptiste Bagary et Marie Louise Callot. Acte de naissance : Gentilly, naissances 1833-1837, acte dressé le 27 mars 1835, enfant né le 26 mars 1835 à 4h. Déclaration faite par le père lui-même.",
-      "field": "relative",
-      "label": "Proche (+ Enfant)",
-      "oldVal": "(Absent)",
-      "newVal": "Edouard Alexandre BAGARY",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": {
-        "relation": "child",
-        "given": "Edouard Alexandre",
-        "surname": "Bagary",
-        "sex": "M",
-        "birthDate": "26/03/1835",
-        "birthPlace": "Gentilly"
-      },
-      "createdAt": 1796817525119
-    }
-  ]
+  "suggestions": []
 }
