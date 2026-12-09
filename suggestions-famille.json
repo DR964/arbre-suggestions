@@ -159,6 +159,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796835119744
+    },
+    {
+      "id": "SUG_1796835193453_nbfjp",
+      "personId": "I297",
+      "personName": "Eugénie BAGARY",
+      "author": "Muse",
+      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 5411 du 14 octobre 1890).",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "",
+      "newVal": "Acte de naissance : Paris 14e, acte n° 5411 du 14 octobre 1890. Née le 14/10/1890 à 47 rue du Faubourg-Saint-Jacques, fille de Louise Bagary, sans père déclaré.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796835193453
     }
   ]
 }
