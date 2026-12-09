@@ -1,3 +1,27 @@
 {
-  "suggestions": []
+  "suggestions": [
+    {
+      "id": "SUG_1796817746922_rdn3j",
+      "personId": "I293",
+      "personName": "Edouard Alexandre BAGARY",
+      "author": "Muse",
+      "comment": "Muse - Fille d'Edouard Alexandre Bagary et Marie Louise Boullenat. Acte de naissance : Gentilly, naissances 1866, acte n° 114 dressé le 29 juillet 1866, enfant née le 28 juillet 1866 à 19h. Vigilance : elle est dite Emilie sur cet acte mais Eugénie sur les actes de naissance de ses enfants Alice (1888), Eugénie (1890) et Eugène (1892) à Paris 14e — identification très probable, âges concordants (21 ans en 1888, 24 en 1890, 26 en 1892).",
+      "field": "relative",
+      "label": "Proche (+ Enfant)",
+      "oldVal": "(Absent)",
+      "newVal": "Louise Emilie BAGARY",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "child",
+        "given": "Louise Emilie",
+        "surname": "Bagary",
+        "sex": "F",
+        "birthDate": "28/07/1866",
+        "birthPlace": "Gentilly"
+      },
+      "createdAt": 1796817746922
+    }
+  ]
 }
