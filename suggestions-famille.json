@@ -1,22 +1,6 @@
 {
   "suggestions": [
     {
-      "id": "SUG_1796782180446_nrndw",
-      "personId": "I5",
-      "personName": "Aimé Louis Léon CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Fiche matricule 1311, bureau de Reims, Archives départementales de la Marne 1 R 1264.",
-      "field": "occu",
-      "label": "Profession",
-      "oldVal": "Charpentier",
-      "newVal": "Charpentier ; entrepreneur travaux publics",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796782180447
-    },
-    {
       "id": "SUG_1796782180447_5982z",
       "personId": "I5",
       "personName": "Aimé Louis Léon CAILLET",
