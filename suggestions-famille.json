@@ -38,6 +38,22 @@
         "birthPlace": ""
       },
       "createdAt": 1796819360294
+    },
+    {
+      "id": "SUG_1796819664379_m0kwa",
+      "personId": "I39",
+      "personName": "Jules Germain BAGARY",
+      "author": "Muse",
+      "comment": "Muse - Note d'après l'acte de naissance n°331, Gentilly.",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "",
+      "newVal": "Acte de naissance n°331, Gentilly : né le 29 novembre 1845 à 08h, fils de Jean Louis Bagary et Marie Joséphine Collet, rue de Bicêtre, Gentilly. Chandelier, puis plombier, puis receveur buraliste des contributions indirectes (1882, Montrouge). Classe 1865. Décédé avant 1902.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796819664381
     }
   ]
 }
