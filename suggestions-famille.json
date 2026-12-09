@@ -175,6 +175,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796833114857
+    },
+    {
+      "id": "SUG_1796833153922_w938p",
+      "personId": "I15",
+      "personName": "Pierre Albert CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 1 du 3 juillet 1914) et des mentions marginales.",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "",
+      "newVal": "Acte de naissance : Chenay, registre 2 E 163/14, acte n° 1 du 3 juillet 1914. Né le 03/07/1914 à 13h, fils d'Henri Caillet, 33 ans, charron, et de Marthe Elisa Deligat. Mentions marginales : marié à Saint-Thierry le 08/01/1938 avec Paulette Victoria Aline (nom illisible) ; mariage dissous par jugement du tribunal civil de Reims du 08/01/1947, transcrit le 14/05/1947.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796833153922
     }
   ]
 }
