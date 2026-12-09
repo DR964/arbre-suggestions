@@ -1,20 +1,3 @@
 {
-  "suggestions": [
-    {
-      "id": "SUG_1796811464240_1rs0h",
-      "personId": "I500116",
-      "personName": "Cécile Réjane France BAGARY",
-      "author": "Muse",
-      "comment": "Muse - Décès : acte n° 2631, Reims, 24 novembre 1999 (fichier INSEE des décès via acte-deces.fr, page Décès des familles Bagary). Naissance et décès déjà dans l'arbre ; le numéro d'acte est l'information nouvelle.",
-      "field": "note",
-      "label": "Note biographique",
-      "oldVal": "Père au front à la naissance car présenté par officier.\nMariée le 16 avril 1938 à Tinqueux\n",
-      "newVal": "Père au front à la naissance car présenté par officier.\nMariée le 16 avril 1938 à Tinqueux\nDécès : acte n° 2631, Reims, 24 novembre 1999 (fichier INSEE des décès via acte-deces.fr, page Décès des familles Bagary).",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": null,
-      "createdAt": 1796811464240
-    }
-  ]
+  "suggestions": []
 }
