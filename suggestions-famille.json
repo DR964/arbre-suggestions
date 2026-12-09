@@ -143,6 +143,22 @@
       "eventPayload": null,
       "relPayload": null,
       "createdAt": 1796834159634
+    },
+    {
+      "id": "SUG_1796835119743_6hyou",
+      "personId": "I296",
+      "personName": "Alice BAGARY",
+      "author": "Muse",
+      "comment": "Muse - Ajout de la référence de l'acte de naissance (n° 2481 du 22 mai 1888).",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "",
+      "newVal": "Acte de naissance : Paris 14e, acte n° 2481 du 22 mai 1888. Née le 20/05/1888 à 47 rue du Faubourg-Saint-Jacques, fille de Louise Bagary, sans père déclaré.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796835119744
     }
   ]
 }
