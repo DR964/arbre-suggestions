@@ -68,6 +68,22 @@
         "birthPlace": "Pouillon (Marne)"
       },
       "createdAt": 1796862717761
+    },
+    {
+      "id": "SUG_1796862756378_6mu6e",
+      "personId": "I303",
+      "personName": "Marie Alphonsine CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Correction définitive : Jonot (et non Jonor), né à Pouillon. La suggestion de note avec Jonor est à rejeter.",
+      "field": "note",
+      "label": "Note biographique",
+      "oldVal": "Publications de mariage : 29/09 et 06/10/1889, actes n° 9 et 10, registre 2 E 163/11. Époux : Albert Jean Baptiste Jonot, 28 ans, vigneron. Épouse : Marie Alphonsine Caillet, 20 ans.\nActe de mariage : Chenay, registre 2 E 163/11, acte n° 3 du 12 octobre 1889. Mariée le 12/10/1889 avec Albert Jean Baptiste Jonot, 28 ans, vigneron, né le 04/02/1861, fils de Joseph Henri Jonot et Marguerite Mélanie Juiart.",
+      "newVal": "Publications de mariage : 29/09 et 06/10/1889, actes n° 9 et 10, registre 2 E 163/11. Époux : Albert Jean Baptiste Jonot, 28 ans, vigneron. Épouse : Marie Alphonsine Caillet, 20 ans.\n  Acte de mariage : Chenay, registre 2 E 163/11, acte n° 3 du 12 octobre 1889. Mariée le 12/10/1889 avec Albert Jean Baptiste Jonot, 28 ans, vigneron, né le 04/02/1861, fils de Joseph Henri Jonot et Marguerite Mélanie Juiart.\nActe de mariage : Chenay, registre 2 E 163/11, acte n° 3 du 12 octobre 1889. Mariée le 12/10/1889 avec Jean Baptiste Albert Jonot, 28 ans, vigneron, né à Pouillon (Marne) le 04/02/1861 (acte de naissance n° 2, Pouillon, 2 E 522/6, dressé le 05/02/1861), fils de Joseph Henri Jonot et Marguerite Mélanie Juiart.",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": null,
+      "createdAt": 1796862756378
     }
   ]
 }
