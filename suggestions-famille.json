@@ -68,29 +68,6 @@
         "birthPlace": ""
       },
       "createdAt": 1796856174506
-    },
-    {
-      "id": "SUG_1796857359082_rcjid",
-      "personId": "I303",
-      "personName": "Marie Alphonsine CAILLET",
-      "author": "Muse",
-      "comment": "Muse - Correction : l'époux de Marie Alphonsine est Jean Baptiste Albert Jonor (et non Albert Jean Baptiste Jonot), d'après la lecture de David de l'acte de mariage du 12 octobre 1889 (acte n° 3, Chenay, 2 E 163/11). La suggestion Jonot est à rejeter.",
-      "field": "relative",
-      "label": "Proche (+ Conjoint(e))",
-      "oldVal": "(Absent)",
-      "newVal": "Jean Baptiste Albert JONOR",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": {
-        "relation": "spouse",
-        "given": "Jean Baptiste Albert",
-        "surname": "Jonor",
-        "sex": "M",
-        "birthDate": "04/02/1861",
-        "birthPlace": ""
-      },
-      "createdAt": 1796857359082
     }
   ]
 }
