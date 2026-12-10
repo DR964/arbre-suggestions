@@ -1,29 +1,6 @@
 {
   "suggestions": [
     {
-      "id": "SUG_1796856027428_v2wfi",
-      "personId": "I4",
-      "personName": "Joséphine Claire Léonie HERBILLON",
-      "author": "Muse",
-      "comment": "Muse - Ajout du père de Joséphine, Jean Baptiste Herbillon, d'après son acte de mariage du 19 août 1861 (acte n° 2, Chenay, 2 E 163/8).",
-      "field": "relative",
-      "label": "Proche (+ Père)",
-      "oldVal": "(Absent)",
-      "newVal": "Jean Baptiste HERBILLON",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": {
-        "relation": "father",
-        "given": "Jean Baptiste",
-        "surname": "Herbillon",
-        "sex": "M",
-        "birthDate": "~1813",
-        "birthPlace": ""
-      },
-      "createdAt": 1796856027429
-    },
-    {
       "id": "SUG_1796856077101_h10ek",
       "personId": "I4",
       "personName": "Joséphine Claire Léonie HERBILLON",
