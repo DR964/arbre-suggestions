@@ -47,29 +47,6 @@
       "createdAt": 1796856077102
     },
     {
-      "id": "SUG_1796856114042_knkrs",
-      "personId": "I4",
-      "personName": "Joséphine Claire Léonie HERBILLON",
-      "author": "Muse",
-      "comment": "Muse - Ajout du frère de Joséphine, Louis Herbillon, témoin et oncle maternel sur l'acte de naissance de Clément Toussaint Caillet du 18 novembre 1863 (acte n° 6, Chenay, 2 E 163/9).",
-      "field": "relative",
-      "label": "Proche (+ Frère/Sœur)",
-      "oldVal": "(Absent)",
-      "newVal": "Louis HERBILLON",
-      "mediaDataUrl": "",
-      "docPayload": null,
-      "eventPayload": null,
-      "relPayload": {
-        "relation": "sibling",
-        "given": "Louis",
-        "surname": "Herbillon",
-        "sex": "M",
-        "birthDate": "~1840",
-        "birthPlace": ""
-      },
-      "createdAt": 1796856114042
-    },
-    {
       "id": "SUG_1796856174506_t5plv",
       "personId": "I303",
       "personName": "Marie Alphonsine CAILLET",
