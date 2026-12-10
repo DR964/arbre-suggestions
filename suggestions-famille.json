@@ -45,6 +45,29 @@
         "birthPlace": ""
       },
       "createdAt": 1796856077102
+    },
+    {
+      "id": "SUG_1796862717761_s3b1x",
+      "personId": "I303",
+      "personName": "Marie Alphonsine CAILLET",
+      "author": "Muse",
+      "comment": "Muse - Époux de Marie Alphonsine : Jean Baptiste Albert Jonot, vigneron, né à Pouillon le 04/02/1861 (acte de naissance n° 2, Pouillon, 2 E 522/6, dressé le 05/02/1861), fils de Joseph Henri Jonot et Marguerite Mélanie Juiart. Orthographe Jonot confirmée par l'acte de mariage (n° 3 du 12/10/1889, Chenay, 2 E 163/11), la table décennale des mariages de Chenay et l'acte de naissance de Pouillon. Les deux versions en attente (Jonor, et Albert Jean Baptiste Jonot) sont à rejeter.",
+      "field": "relative",
+      "label": "Proche (+ Conjoint(e))",
+      "oldVal": "(Absent)",
+      "newVal": "Jean Baptiste Albert JONOT",
+      "mediaDataUrl": "",
+      "docPayload": null,
+      "eventPayload": null,
+      "relPayload": {
+        "relation": "spouse",
+        "given": "Jean Baptiste Albert",
+        "surname": "Jonot",
+        "sex": "M",
+        "birthDate": "04/02/1861",
+        "birthPlace": "Pouillon (Marne)"
+      },
+      "createdAt": 1796862717761
     }
   ]
 }
